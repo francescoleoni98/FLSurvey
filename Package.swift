@@ -18,7 +18,7 @@ let package = Package(
 			targets: ["FLSurvey"]),
 	],
 	dependencies: [
-		.package(url: "https://github.com/francescoleoni98/FLNavigation.git", .upToNextMajor(from: "1.0.0")),
+		.package(url: "https://github.com/francescoleoni98/FLNavigation.git", .upToNextMajor(from: "2.0.0")),
 		.package(url: "https://github.com/francescoleoni98/FLShared.git", .upToNextMajor(from: "1.0.0"))
 	],
 	targets: [
