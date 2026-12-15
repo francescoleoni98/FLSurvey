@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/francescoleoni98/FLNavigation.git",
       "state" : {
-        "revision" : "f4ae141fa1b381f34bed8db53ecba66381776eab",
-        "version" : "2.0.0"
+        "revision" : "41f9d8478bebd848f4d5667cc7a009819d5594a4",
+        "version" : "2.0.1"
       }
     },
     {
